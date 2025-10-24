@@ -1,0 +1,32 @@
+.grid-container-area{
+    display: grid;
+    height: 100vh;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+    "page-header"
+    "main-article"
+    "page-footer";
+
+    gap: 5px;
+}
+
+.page-header{
+    grid-area: page-header;
+    height: auto;
+    background-color: aqua;
+}
+
+.main-article{
+    background-color: burlywood;
+    padding: 10px;
+}
+
+#gambarartikel{
+    float: left;
+}
+
+.page-footer{
+    grid-area: page-footer;
+    height: auto;
+    background-color: blueviolet;
+}
